@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "URL/Sistemas/REDES.md",
+                "file": "URL/Sistemas/03 SISTEMAS OPERATIVOS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "REDES"
+              "title": "03 SISTEMAS OPERATIVOS"
             }
           },
           {
@@ -196,6 +196,10 @@
   },
   "active": "05b8be6d2236fe42",
   "lastOpenFiles": [
+    "IMAGES/Pasted image 20260625181309.png",
+    "URL/Sistemas/02 SEGURIDAD INFORMÁTICA.md",
+    "URL/Sistemas/03 SISTEMAS OPERATIVOS.md",
+    "URL/Sistemas/01 REDES.md",
     "IMAGES",
     "ODOO/LECCIÓN 3.md",
     "IMAGES/Pasted image 20260624180253.png",
@@ -210,7 +214,6 @@
     "ODOO/REUNIÓN.md",
     "ODOO/LECCIÓN 1.md",
     "IMAGES/Pasted image 20260622172141.png",
-    "URL/Sistemas/REDES.md",
     "ODOO/LECCIÓN 2.md",
     "URL/Sistemas",
     "URL",
