@@ -4,38 +4,67 @@
     "type": "split",
     "children": [
       {
-        "id": "4ec3aa57ebe8e847",
+        "id": "d07650453c7e46fe",
         "type": "tabs",
         "children": [
           {
-            "id": "65a13cb29b48a3ab",
+            "id": "cbbf793afd819548",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "URL/Sistemas/03 SISTEMAS OPERATIVOS.md",
+                "file": "URL/Informática/01 Base de Datos I.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "03 SISTEMAS OPERATIVOS"
+              "title": "01 Base de Datos I"
             }
           },
           {
-            "id": "f8fcfe8751ff99fd",
+            "id": "7465eddf6882d92c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ODOO/REUNIÓN.md",
+                "file": "URL/Informática/02 Análisis y Diseño.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "REUNIÓN"
+              "title": "02 Análisis y Diseño"
+            }
+          },
+          {
+            "id": "70021f9e3b20b961",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "URL/Informática/03 Base de Datos II.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "03 Base de Datos II"
+            }
+          },
+          {
+            "id": "5a5de19eed3dde1e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "URL/Informática/05 Desarrollo Web.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "05 Desarrollo Web"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -194,26 +223,36 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "05b8be6d2236fe42",
+  "active": "5a5de19eed3dde1e",
   "lastOpenFiles": [
-    "IMAGES/Pasted image 20260625181309.png",
-    "URL/Sistemas/02 SEGURIDAD INFORMÁTICA.md",
+    "URL/Informática/04 Ingeniería de Software I.md",
+    "URL/Informática/05 Desarrollo Web.md",
+    "URL/Informática/03 Base de Datos II.md",
+    "URL/Informática/02 Análisis y Diseño.md",
+    "IMAGES/Pasted image 20260702174636.png",
+    "IMAGES/Pasted image 20260702174246.png",
+    "IMAGES/Pasted image 20260702174151.png",
+    "IMAGES/Pasted image 20260702173848.png",
+    "IMAGES/Pasted image 20260702173832.png",
+    "IMAGES/Pasted image 20260702173738.png",
+    "IMAGES/Pasted image 20260702173107.png",
+    "URL/Informática/01 Base de Datos I.md",
+    "IMAGES/Pasted image 20260701172655.png",
+    "IMAGES/Pasted image 20260701170532.png",
+    "IMAGES/Pasted image 20260701170441.png",
+    "URL/Informática",
+    "URL/Sistemas/08 TEORÍA DE SISTEMAS.md",
+    "URL/Sistemas/07 MODELACIÓN Y SIMULACIÓN.md",
+    "URL/Sistemas/06 ORGANIZACIÓN COMPUTACIONAL.md",
+    "URL/Sistemas/05 ARQUITECTURA DEL COMPUTADOR.md",
+    "URL/Sistemas/04 VIRTUALIZACIÓN.md",
     "URL/Sistemas/03 SISTEMAS OPERATIVOS.md",
+    "ODOO/REUNIÓN.md",
+    "URL/Sistemas/02 SEGURIDAD INFORMÁTICA.md",
     "URL/Sistemas/01 REDES.md",
     "IMAGES",
     "ODOO/LECCIÓN 3.md",
-    "IMAGES/Pasted image 20260624180253.png",
-    "IMAGES/Pasted image 20260624180232.png",
-    "IMAGES/Pasted image 20260624180030.png",
-    "IMAGES/Pasted image 20260624175953.png",
-    "IMAGES/Pasted image 20260624175818.png",
-    "IMAGES/Pasted image 20260624175658.png",
-    "IMAGES/Pasted image 20260624175456.png",
-    "IMAGES/Pasted image 20260624175302.png",
-    "IMAGES/Pasted image 20260624175003.png",
-    "ODOO/REUNIÓN.md",
     "ODOO/LECCIÓN 1.md",
-    "IMAGES/Pasted image 20260622172141.png",
     "ODOO/LECCIÓN 2.md",
     "URL/Sistemas",
     "URL",
