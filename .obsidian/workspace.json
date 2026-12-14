@@ -4,95 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "d07650453c7e46fe",
+        "id": "68ff40abc43a64cf",
         "type": "tabs",
         "children": [
           {
-            "id": "cbbf793afd819548",
+            "id": "40ec8ca4f56de786",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "URL/Informática/01 Base de Datos I.md",
+                "file": "TRABAJO LEO/ICDT.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01 Base de Datos I"
-            }
-          },
-          {
-            "id": "7465eddf6882d92c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "URL/Informática/02 Análisis y Diseño.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "02 Análisis y Diseño"
-            }
-          },
-          {
-            "id": "70021f9e3b20b961",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "URL/Informática/03 Base de Datos II.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "03 Base de Datos II"
-            }
-          },
-          {
-            "id": "5a5de19eed3dde1e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "URL/Informática/02 Análisis y Diseño.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "02 Análisis y Diseño"
-            }
-          },
-          {
-            "id": "ad80f08ed719967c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "URL/Informática/07 Inteligencia Artificial.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "07 Inteligencia Artificial"
-            }
-          },
-          {
-            "id": "9de1e101738c1b7d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "URL/Informática/09 Manejo e Implementación de Archivos.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "09 Manejo e Implementación de Archivos"
+              "title": "ICDT"
             }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "vertical"
@@ -112,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Explorador de archivos"
@@ -149,7 +80,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 559.2755584716797,
+    "collapsed": true
   },
   "right": {
     "id": "fb0c3d8750a294e3",
@@ -251,42 +183,50 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "05b8be6d2236fe42",
+  "active": "40ec8ca4f56de786",
   "lastOpenFiles": [
-    "URL/Gestión",
-    "URL/Informática/08 Lenguajes Formales y Autómatas  Compiladores.md",
-    "URL/Informática/09 Manejo e Implementación de Archivos.md",
-    "URL/Informática/07 Inteligencia Artificial.md",
-    "URL/Informática/06 Ingeniería de Software II.md",
-    "URL/Informática/02 Análisis y Diseño.md",
     "URL/Informática/01 Base de Datos I.md",
+    "TRABAJO LEO/ICDT.md",
+    "TRABAJO LEO",
     "URL/Informática/05 Desarrollo Web.md",
-    "URL/Informática/04 Ingeniería de Software I.md",
-    "URL/Informática/03 Base de Datos II.md",
-    "IMAGES/Pasted image 20260702174636.png",
-    "IMAGES/Pasted image 20260702174246.png",
-    "IMAGES/Pasted image 20260702174151.png",
-    "IMAGES/Pasted image 20260702173848.png",
-    "IMAGES/Pasted image 20260702173832.png",
-    "IMAGES/Pasted image 20260702173738.png",
-    "IMAGES/Pasted image 20260702173107.png",
-    "IMAGES/Pasted image 20260701172655.png",
-    "IMAGES/Pasted image 20260701170532.png",
-    "IMAGES/Pasted image 20260701170441.png",
-    "URL/Informática",
-    "URL/Sistemas/08 TEORÍA DE SISTEMAS.md",
-    "URL/Sistemas/07 MODELACIÓN Y SIMULACIÓN.md",
     "URL/Sistemas/06 ORGANIZACIÓN COMPUTACIONAL.md",
-    "URL/Sistemas/05 ARQUITECTURA DEL COMPUTADOR.md",
     "URL/Sistemas/04 VIRTUALIZACIÓN.md",
     "URL/Sistemas/03 SISTEMAS OPERATIVOS.md",
-    "ODOO/REUNIÓN.md",
     "URL/Sistemas/02 SEGURIDAD INFORMÁTICA.md",
     "URL/Sistemas/01 REDES.md",
+    "URL/Gestión/12 Investigación de Operaciones I.md",
+    "URL/Gestión/11 Producción y Operaciones I.md",
+    "URL/Gestión/10 Ingeniería de Métodos I.md",
+    "URL/Gestión/09 Formulación y Evaluación  de Proyectos de Ingeniería.md",
+    "URL/Gestión/08 Probabilidad y Estadística.md",
+    "URL/Gestión/07 Estadística Inferencial.md",
+    "URL/Gestión/06 Comportamiento Organizacional.md",
+    "URL/Gestión/05 Fundamentos de Administración y Análisis Financiero.md",
+    "URL/Gestión/04 Ingeniería Económica.md",
+    "URL/Gestión/03 Gestión de Negocios.md",
+    "URL/Gestión/02 Ingeniería de Costos.md",
+    "URL/Gestión/01 Fundamentos de Economía.md",
+    "URL/Informática/04 Ingeniería de Software I.md",
+    "URL/Informática/02 Análisis y Diseño.md",
+    "URL/Informática/09 Manejo e Implementación de Archivos.md",
+    "URL/Informática/08 Lenguajes Formales y Autómatas  Compiladores.md",
+    "URL/Informática/07 Inteligencia Artificial.md",
+    "URL/Informática/06 Ingeniería de Software II.md",
+    "Pasted image 20260820184827.png",
+    "Pasted image 20260819184649.png",
+    "Pasted image 20260819184622.png",
+    "Pasted image 20260819181403.png",
+    "Pasted image 20260819181240.png",
+    "Pasted image 20260819181220.png",
+    "Pasted image 20260819180723.png",
+    "Pasted image 20260819180658.png",
+    "Pasted image 20260819174234.png",
+    "Pasted image 20260819174025.png",
+    "FrontEnd",
+    "URL/Gestión/Sin nombre",
+    "URL/Gestión",
+    "URL/Informática",
     "IMAGES",
-    "ODOO/LECCIÓN 3.md",
-    "ODOO/LECCIÓN 1.md",
-    "ODOO/LECCIÓN 2.md",
     "URL/Sistemas",
     "URL",
     "ODOO"

@@ -224,31 +224,31 @@ Aquí siempre comenzamos con la subred más grande y terminará con la más pequ
 
 Primero ordenamos los departamentos de mayor a menor:
 
-|#|Departamento|Hosts reales|Bits necesarios|Hosts útiles|Máscara|
-|---|---|---|---|---|---|
-|1|Sede A — Admin|30|5 bits|30|/27|
-|2|Sede A — Ventas|25|5 bits|30|/27|
-|3|Sede B — Ventas|20|5 bits|30|/27|
-|4|Sede A — TI|20|5 bits|30|/27|
-|5|Sede B — Admin|15|4 bits|14|/28|
-|6|Sede C — Ventas|12|4 bits|14|/28|
-|7|Sede B — TI|10|4 bits|14|/28|
-|8|Sede C — Admin|10|4 bits|14|/28|
-|9|Sede C — TI|8|4 bits|14|/28|
+| #   | Departamento    | Hosts reales | Bits necesarios | Hosts útiles | Máscara |
+| --- | --------------- | ------------ | --------------- | ------------ | ------- |
+| 1   | Sede A — Admin  | 30           | 5 bits          | 30           | /27     |
+| 2   | Sede A — Ventas | 25           | 5 bits          | 30           | /27     |
+| 3   | Sede B — Ventas | 20           | 5 bits          | 30           | /27     |
+| 4   | Sede A — TI     | 20           | 5 bits          | 30           | /27     |
+| 5   | Sede B — Admin  | 15           | 4 bits          | 14           | /28     |
+| 6   | Sede C — Ventas | 12           | 4 bits          | 14           | /28     |
+| 7   | Sede B — TI     | 10           | 4 bits          | 14           | /28     |
+| 8   | Sede C — Admin  | 10           | 4 bits          | 14           | /28     |
+| 9   | Sede C — TI     | 8            | 4 bits          | 14           | /28     |
 
 Ahora asignamos desde `192.168.0.0`:
 
-|Subred|Departamento|Red|Primer host|Último host|Broadcast|Máscara|
-|---|---|---|---|---|---|---|
-|1|Sede A — Admin|192.168.0.0|192.168.0.1|192.168.0.30|192.168.0.31|/27|
-|2|Sede A — Ventas|192.168.0.32|192.168.0.33|192.168.0.62|192.168.0.63|/27|
-|3|Sede B — Ventas|192.168.0.64|192.168.0.65|192.168.0.94|192.168.0.95|/27|
-|4|Sede A — TI|192.168.0.96|192.168.0.97|192.168.0.126|192.168.0.127|/27|
-|5|Sede B — Admin|192.168.0.128|192.168.0.129|192.168.0.142|192.168.0.143|/28|
-|6|Sede C — Ventas|192.168.0.144|192.168.0.145|192.168.0.158|192.168.0.159|/28|
-|7|Sede B — TI|192.168.0.160|192.168.0.161|192.168.0.174|192.168.0.175|/28|
-|8|Sede C — Admin|192.168.0.176|192.168.0.177|192.168.0.190|192.168.0.191|/28|
-|9|Sede C — TI|192.168.0.192|192.168.0.193|192.168.0.206|192.168.0.207|/28|
+| Subred | Departamento    | Red           | Primer host   | Último host   | Broadcast     | Máscara |
+| ------ | --------------- | ------------- | ------------- | ------------- | ------------- | ------- |
+| 1      | Sede A — Admin  | 192.168.0.0   | 192.168.0.1   | 192.168.0.30  | 192.168.0.31  | /27     |
+| 2      | Sede A — Ventas | 192.168.0.32  | 192.168.0.33  | 192.168.0.62  | 192.168.0.63  | /27     |
+| 3      | Sede B — Ventas | 192.168.0.64  | 192.168.0.65  | 192.168.0.94  | 192.168.0.95  | /27     |
+| 4      | Sede A — TI     | 192.168.0.96  | 192.168.0.97  | 192.168.0.126 | 192.168.0.127 | /27     |
+| 5      | Sede B — Admin  | 192.168.0.128 | 192.168.0.129 | 192.168.0.142 | 192.168.0.143 | /28     |
+| 6      | Sede C — Ventas | 192.168.0.144 | 192.168.0.145 | 192.168.0.158 | 192.168.0.159 | /28     |
+| 7      | Sede B — TI     | 192.168.0.160 | 192.168.0.161 | 192.168.0.174 | 192.168.0.175 | /28     |
+| 8      | Sede C — Admin  | 192.168.0.176 | 192.168.0.177 | 192.168.0.190 | 192.168.0.191 | /28     |
+| 9      | Sede C — TI     | 192.168.0.192 | 192.168.0.193 | 192.168.0.206 | 192.168.0.207 | /28     |
 
 Y nos sobra desde `192.168.0.208` hasta `192.168.0.255` para futuras subredes o enlaces entre routers.
 # VLAN´s
@@ -263,12 +263,12 @@ Sin las VLAN, todos los dispositivos conectados a un switch están en la misma r
 Un switch normal conecta dispositivos físicamente. Un Switch con VLANs permite decirle "Los puertos 1 al 8 pertenecen a la VLAN 10, los puertos 9 al 16 a la VLAN 20, y los puertos 17 al 24 a la VLAN 30". Aunque todos estén en el mismo switch físico, no se pueden comunicar entre sí a menos que haya un router o switch de capa 3 en medio.
 ## Conceptos Clave
 
-|Concepto|¿Qué es?|
-|---|---|
-|**VLAN ID**|Número que identifica la VLAN (1-4094)|
-|**Puerto de acceso**|Puerto que pertenece a una sola VLAN. Conecta dispositivos finales|
-|**Puerto troncal (trunk)**|Puerto que transporta tráfico de **múltiples VLANs**. Conecta switches entre sí o switch con router|
-|**Etiquetado 802.1Q**|Estándar que agrega una etiqueta a la trama para identificar a qué VLAN pertenece|
+| Concepto                   | ¿Qué es?                                                                                            |
+| -------------------------- | --------------------------------------------------------------------------------------------------- |
+| **VLAN ID**                | Número que identifica la VLAN (1-4094)                                                              |
+| **Puerto de acceso**       | Puerto que pertenece a una sola VLAN. Conecta dispositivos finales                                  |
+| **Puerto troncal (trunk)** | Puerto que transporta tráfico de **múltiples VLANs**. Conecta switches entre sí o switch con router |
+| **Etiquetado 802.1Q**      | Estándar que agrega una etiqueta a la trama para identificar a qué VLAN pertenece                   |
 ## Inter VLAN routing
 Es el que decide si una VLAN puede hablar o no con otra VLAN.
 Con VLANs → el ping **no llega**. Son redes separadas. Para que llegue, el paquete tiene que salir por el trunk al router, el router decide si lo permite, y lo devuelve por el trunk a la VLAN correcta.
@@ -286,20 +286,20 @@ Es decir por dónde mando un paquete para que llegue a su destino. El router rev
 El administrador manualmente le dice al router cada ruta.
 **Ventajas**
 - Simple de configurar en redes pequeñas
-- Predecible, siempre usa la ruta que uno deifinio
+- Predecible, siempre usa la ruta que uno definió
 - Menos consumo de recursos.
-**Desventaajas**
+**Desventajas**
 - Si una ruta cae, el router no busca alternativa automáticamente.
 - En redes grandes es imposible de mantener manualmente.
 ## Enrutamiento Dinámico
 Los routers se hablan entre sí y se comparten sus tablas de enrutamiento automáticamente. Si una ruta  cae entonces buscan otra automáticamente.
 
-|Protocolo|Tipo|¿Cómo encuentra la mejor ruta?|
-|---|---|---|
-|**RIP**|Distance Vector|Cuenta saltos (máximo 15)|
-|**OSPF**|Link State|Calcula el costo por ancho de banda|
-|**EIGRP**|Híbrido|Combina velocidad, carga, delay|
-|**BGP**|Path Vector|Usado en internet entre ISPs|
+| Protocolo | Tipo            | ¿Cómo encuentra la mejor ruta?      |
+| --------- | --------------- | ----------------------------------- |
+| **RIP**   | Distance Vector | Cuenta saltos (máximo 15)           |
+| **OSPF**  | Link State      | Calcula el costo por ancho de banda |
+| **EIGRP** | Híbrido         | Combina velocidad, carga, delay     |
+
 ## RIP VS OSPF
 
 |               | RIP                   | OSPF                     |

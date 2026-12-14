@@ -3,11 +3,11 @@ Es la forma en que los registros de datos se estructuran físicamente dentro de 
 Un registro es un conjunto de datos relacionados. 
 Por ejemplo, en un archivo de estudiantes:
 
-|Carné|Nombre|Carrera|
-|---|---|---|
-|1001|Ana|Sistemas|
-|1002|Luis|Civil|
-|1003|María|Industrial|
+| Carné | Nombre | Carrera    |
+| ----- | ------ | ---------- |
+| 1001  | Ana    | Sistemas   |
+| 1002  | Luis   | Civil      |
+| 1003  | María  | Industrial |
 
 Cada fila es un **registro**.
 

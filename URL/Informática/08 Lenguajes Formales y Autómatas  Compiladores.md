@@ -76,14 +76,14 @@ Vamos con algo mínimo — la expresión: `x = 5 + 3;`
 
 ### Fase 1 — Léxico (identifica las piezas)
 
-|Lexema|Token|
-|---|---|
-|`x`|IDENTIFICADOR|
-|`=`|ASIGNACIÓN|
-|`5`|NÚMERO|
-|`+`|SUMA|
-|`3`|NÚMERO|
-|`;`|FIN|
+| Lexema | Token         |
+| ------ | ------------- |
+| `x`    | IDENTIFICADOR |
+| `=`    | ASIGNACIÓN    |
+| `5`    | NÚMERO        |
+| `+`    | SUMA          |
+| `3`    | NÚMERO        |
+| `;`    | FIN           |
 
 **Qué hizo:** solo cortó el texto en piezas y les puso etiqueta. No sabe si esto tiene sentido, solo identificó qué es cada cosa.
 

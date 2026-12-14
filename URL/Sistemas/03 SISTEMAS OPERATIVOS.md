@@ -58,7 +58,7 @@ Un hilo es la unidad más pequeña en ejecución dentro de un proceso.
 Un proceso es una fábrica. Los hilos son los obreros dentro de esa fábrica. Todos comparten el mismo espacio y herramientas, pero cada uno hace su tarea independiente. Por ejemplo nuestro navegador es un proceso. Cada pestaña abierta es un hilo. Por eso podemos cargar varias páginas al mismo tiempo sin que una bloquee a otra.
 # Algoritmos de Planificación
 El scheduler o planificador decide qué proceso usa el procesador y cuándo. Como el procesador solo puede ejecutar un proceso a la vez, necesita un algoritmo para organizarlos.
-### FCFS - First Come First Served
+## FCFS - First Come First Served
 El primero que llega, el primero se atienda. Como una fila del banco.
 
 | Proceso | Llegada | Duración |

@@ -1,7 +1,7 @@
 # Transacciones y Concurrencia
 ## Transacciones
-Una transacción es un conjunto de operaciones que se tratan como una sola unidad indivisible. O se ejecutan todas o ninguna.
-## Propiedades ACID
+Una transacción es un conjunto de operaciones que se tratan como una sola . O se ejecutan todas o ninguna.
+## Propiedades ACID - ACAD
 
 | Propiedad    | Qué garantiza                                                                    | Ejemplo                                                                                                                                                    |
 | ------------ | -------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |

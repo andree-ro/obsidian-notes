@@ -1,6 +1,7 @@
+La arquitectura del computador define como está organizado y cómo funciona internamente un sistema computacional.
 # Tipos de Arquitectura
 ## Von Neumann
-La arquitectura del computador define como está organizado y cómo funciona internamente un sistema computacional.
+
 La arquitectura más famosa y base de todo es la Arquitectura Von Neumann:
 ![[Pasted image 20260627225631.png]]
 ### Componentes

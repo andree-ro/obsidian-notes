@@ -37,9 +37,14 @@ Qué tan fácil es hacer cambios sin romper otras partes? Muy similar a lo de ma
 
 
 - **McCall y Boehm** → miden factores de calidad **del software en sí** (mantenibilidad, portabilidad, eficiencia, etc.)
-- **ISO** → certificación **externa** reconocida internacionalmente
-- **Six Sigma** → reducir defectos con análisis estadístico (más orientado a procesos de manufactura, adoptado también en software)
-- **CMMI** → madurez de procesos **internos** de la empresa desarrolladora
+- **ISO** → certificación **externa** reconocida internacionalmente. ISO 9001 (sistemas de gestión de calidad) **ISO/IEC** (relaciona seguridad, fiabilidad, usabilidad, mantenibilidad)
+- **Six Sigma** → metodología que va a mejorar procesos y reducir defectos y variabilidad, apoyandonos muchísimo por datos y estadística.
+- **CMMI** → madurez de procesos **internos** de la empresa.
+		1. Inicial: procesos improvisados
+		2. Gestionado: Los procesos empiezan a administrarse
+		3. Definido: ya existen procesos establecidos.
+		4. Gestionado Cuantitativamente: se utilizan métricas y datos para controlar los procesos.
+		5. Optimización: existe mejora continua de los procesos
 # DevOps
 Tradicionalmente en una empresa de software había dos equipos separados y con objetivos que chocaban entre sí:
 - **Desarrollo Dev** Su trabajo es agregar funciones nuevas rápido. Su métrica de éxito es: Cuánto código nuevo entregamos?
@@ -97,10 +102,10 @@ Una vez el sistema está en "producción" no se "termina", más bien entra a una
 ITIL es un marco de referencia de mejores prácticas para gestionar servicios de TI, no es una metodología de desarrollo de software, sino específicamente sobre cómo operar y dar soporte a los sistemas que ya están en producción, día a día.
 #### Los dos grandes bloques clásicos
 
-|Bloque|Enfoque|Qué incluye|
-|---|---|---|
-|**Soporte de Servicios**|Reactivo, del día a día|Incidentes, problemas, cambios, liberaciones, configuraciones|
-|**Entrega de Servicios**|Planificación a mediano/largo plazo|Capacidad, disponibilidad, niveles de servicio (SLA), continuidad|
+| Bloque                   | Enfoque                             | Qué incluye                                                       |
+| ------------------------ | ----------------------------------- | ----------------------------------------------------------------- |
+| **Soporte de Servicios** | Reactivo, del día a día             | Incidentes, problemas, cambios, liberaciones, configuraciones     |
+| **Entrega de Servicios** | Planificación a mediano/largo plazo | Capacidad, disponibilidad, niveles de servicio (SLA), continuidad |
 
 Nos enfocamos en **Soporte de Servicios**, que es lo que detalla tu programa.
 ## Soporte de Servicios
